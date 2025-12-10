@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Agenda": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:58517;http://localhost:58518"
+    }
+  }
+}
